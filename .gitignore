@@ -3,3 +3,6 @@
 .sigma/
 *.test
 /experiments/**/report.html
+# Hugo build output
+/public/
+.hugo_build.lock
