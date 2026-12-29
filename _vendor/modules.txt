@@ -1,0 +1,1 @@
+# github.com/tacoda/tacoda-hugo-theme v1.3.0

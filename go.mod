@@ -1,6 +1,6 @@
 module github.com/tacoda/sigma
 
-go 1.25.0
+go 1.25.5
 
 require (
 	github.com/charmbracelet/bubbles v1.0.0
@@ -39,6 +39,7 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/segmentio/asm v1.1.3 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
+	github.com/tacoda/tacoda-hugo-theme v1.3.0 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	github.com/yuin/goldmark v1.7.13 // indirect

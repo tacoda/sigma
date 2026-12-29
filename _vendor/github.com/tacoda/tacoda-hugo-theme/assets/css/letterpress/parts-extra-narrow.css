@@ -1,0 +1,58 @@
+
+/* ---------- permission-page additions ---------- */
+footer {
+  padding: 3rem 0 0;
+  border-top: 3px double var(--rule);
+  margin-top: 3rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--ink-3);
+  line-height: 1.8;
+  display: grid;
+  gap: 0.5rem;
+}
+footer strong { color: var(--ink-2); font-weight: 600; }
+
+/* the four rungs get their own chip colors: open to hidden */
+.chip.kind-mcp    { border-left: 3px solid var(--forest); }
+.chip.kind-mcp b  { color: var(--forest); }
+.chip.kind-ctx    { border-left: 3px solid var(--gold);   }
+.chip.kind-ctx b  { color: var(--gold-ink); }
+.chip.kind-cost   { border-left: 3px solid var(--brick);  }
+.chip.kind-cost b { color: var(--brick); }
+
+/* price rail: the two costs, side by side, under a rung heading */
+.price {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  font-family: var(--mono);
+  overflow: hidden;
+}
+.price > div { background: var(--surface); padding: 0.7rem 0.85rem; }
+.price dt {
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-weight: 700;
+}
+.price dd { margin: 0.3rem 0 0; font-size: 0.8rem; color: var(--ink); line-height: 1.5; }
+.price dd em { font-style: normal; color: var(--ink-3); }
+.price div.standing { border-left: 3px solid var(--brick); }
+.price div.invoked  { border-left: 3px solid var(--gold); }
+.price div.returns  { border-left: 3px solid var(--forest); }
+.price div.hides    { border-left: 3px solid var(--ink-3); }
+
+/* prose lists and cross-references, same as the sibling pages */
+.rung-body ul, .rung-body ol.plain { max-width: var(--measure); margin: 0; padding-left: 1.15rem; }
+.rung-body ul li, .rung-body ol.plain li { margin-bottom: 0.5rem; }
+.rung-body a, .provenance a, footer a { color: var(--brick); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.nongoals { font-family: var(--mono); font-size: 0.72rem; color: var(--ink-3); line-height: 1.8; }
+.nongoals b { color: var(--ink-2); letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.62rem; }
+a.xref { color: var(--brick); text-decoration: none; border-bottom: 1px dotted var(--brick-soft); }
+a.xref:hover, a.xref:focus-visible { border-bottom-style: solid; }
+td a.xref, .standard .ref a.xref { border-bottom-color: var(--rule); }
