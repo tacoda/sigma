@@ -1,0 +1,4 @@
+
+.rung-body ul, .rung-body ol.plain { max-width: var(--measure); margin: 0; padding-left: 1.15rem; }
+.rung-body ul li, .rung-body ol.plain li { margin-bottom: 0.5rem; }
+.rung-body a, .provenance a, footer a, .standfirst a, .thesis a, caption a, .takeaway a, .callout a { color: var(--brick); text-decoration-thickness: 1px; text-underline-offset: 2px; }
